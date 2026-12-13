@@ -1,0 +1,20 @@
+[package]
+name = "everything-rs"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "locate"
+path = "src/main.rs"
+
+[dependencies]
+walkdir = "2"
+ratatui = "0.29"
+crossterm = "0.28"
+fuzzy-matcher = "0.3"
+rayon = "1"
+humansize = "2"
+arboard = "3"
+
+[build-dependencies]
+winres = "0.1"
