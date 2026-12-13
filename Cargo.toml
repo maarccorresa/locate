@@ -7,6 +7,10 @@ edition = "2021"
 name = "locate"
 path = "src/main.rs"
 
+[[bin]]
+name = "locate-gui"
+path = "src/gui_main.rs"
+
 [dependencies]
 walkdir = "2"
 ratatui = "0.29"
@@ -15,6 +19,8 @@ fuzzy-matcher = "0.3"
 rayon = "1"
 humansize = "2"
 arboard = "3"
+eframe = { version = "0.29", default-features = true }
+egui_extras = { version = "0.29", features = ["default"] }
 
 [build-dependencies]
 winres = "0.1"

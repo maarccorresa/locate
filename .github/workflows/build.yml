@@ -39,4 +39,6 @@ jobs:
           body: "Built automatically from commit ${{ github.sha }}"
           prerelease: true
           make_latest: true
-          files: target/release/locate.exe
+          files: |
+            target/release/locate.exe
+            target/release/locate-gui.exe
